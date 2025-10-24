@@ -1,7 +1,7 @@
 # NeRF Project Submission
 
 ## 1. Project Overview
-This project demonstrates Neural Radiance Fields (NeRF) reconstruction from a set of images using Nerfstudio. The goal was to generate a high-quality 3D point cloud and visualize camera poses. The exported point cloud was verified in MeshLab.
+“This project performs 3D reconstruction from a video using Nerfstudio, generating a NeRF model, camera pose visualizations, and an exported point cloud.”
 
 ---
 
